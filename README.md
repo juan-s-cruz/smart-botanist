@@ -33,9 +33,10 @@ sudo apt install python3-dev gcc libc6-dev
 
 ### 2. Environment Setup
 
-Clone this repository and set up the virtual environment:
-Bash
+You can set up your environment using Python's built-in `venv` or with `uv`, a faster, modern alternative.
 
+#### Using `venv` (Standard Library)
+Clone this repository and set up the virtual environment:
 ```bash
 git clone <your-repo-url>
 cd smart-botanist
